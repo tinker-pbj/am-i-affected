@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:21+00:00",
+ "generated": "2026-11-30T19:25+00:00",
  "days": 14,
  "advisories": [
   {
@@ -23,6 +23,17 @@
    "summary": "monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image",
    "published": "2026-11-20",
    "exploited": true
+  },
+  {
+   "id": "GHSA-vx8c-f5hh-c8pf",
+   "cve": "CVE-2026-137182",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/tinyauthapp/tinyauth"
+   ],
+   "summary": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+   "published": "2026-11-30",
+   "exploited": false
   },
   {
    "id": "GHSA-crj3-q72p-ggqm",
