@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:14+00:00",
+ "generated": "2026-12-01T20:22+00:00",
  "days": 14,
  "advisories": [
   {
@@ -25,6 +25,17 @@
    "exploited": true
   },
   {
+   "id": "GHSA-v36f-rjg3-3v46",
+   "cve": "CVE-2026-140004",
+   "ecosystem": "npm",
+   "packages": [
+    "websocket-driver"
+   ],
+   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+   "published": "2026-12-01",
+   "exploited": false
+  },
+  {
    "id": "GHSA-ghv9-86vm-4v8m",
    "cve": "CVE-2026-137199",
    "ecosystem": "npm",
@@ -32,6 +43,17 @@
     "cross-spawn"
    ],
    "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+   "published": "2026-12-01",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-pf93-24xc-xgxc",
+   "cve": "CVE-2026-140016",
+   "ecosystem": "RubyGems",
+   "packages": [
+    "websocket-driver"
+   ],
+   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
    "published": "2026-12-01",
    "exploited": false
   },
@@ -331,17 +353,6 @@
    ],
    "summary": "Atomic Server: Unauthenticated `/setup` invite grants write access to the entire Drive",
    "published": "2026-11-18",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-gfv3-m769-5xm3",
-   "cve": "CVE-2026-53998",
-   "ecosystem": "PyPI",
-   "packages": [
-    "arize-phoenix"
-   ],
-   "summary": "Phoenix: Format String Injection in applyChatTemplate",
-   "published": "2026-11-17",
    "exploited": false
   }
  ]
