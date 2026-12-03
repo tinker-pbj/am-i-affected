@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:38+00:00",
+ "generated": "2026-12-03T18:14+00:00",
  "days": 14,
  "advisories": [
   {
@@ -23,6 +23,17 @@
    "summary": "monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image",
    "published": "2026-11-20",
    "exploited": true
+  },
+  {
+   "id": "GHSA-vxjw-gv4f-vq58",
+   "cve": "CVE-2026-65840",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/getfider/fider"
+   ],
+   "summary": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
+   "published": "2026-12-03",
+   "exploited": false
   },
   {
    "id": "GHSA-hhpj-h56m-9f2p",
@@ -93,6 +104,17 @@
    "exploited": false
   },
   {
+   "id": "GHSA-vx8c-f5hh-c8pf",
+   "cve": "CVE-2026-137182",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/tinyauthapp/tinyauth"
+   ],
+   "summary": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+   "published": "2026-11-30",
+   "exploited": false
+  },
+  {
    "id": "GHSA-7c2r-jhm9-43vf",
    "cve": "CVE-2026-135388",
    "ecosystem": "Go",
@@ -101,17 +123,6 @@
     "github.com/pion/dtls/v3"
    ],
    "summary": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
-   "published": "2026-11-30",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-vx8c-f5hh-c8pf",
-   "cve": "CVE-2026-137182",
-   "ecosystem": "Go",
-   "packages": [
-    "github.com/tinyauthapp/tinyauth"
-   ],
-   "summary": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
    "published": "2026-11-30",
    "exploited": false
   },
@@ -299,39 +310,6 @@
     "nltk"
    ],
    "summary": "NLTK incomplete fix: additional JVM/JAR sandbox bypass through unvalidated launcher tokens in java() command arguments",
-   "published": "2026-11-19",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-xwcw-j52r-34x4",
-   "cve": "CVE-2026-63411",
-   "ecosystem": "Packagist",
-   "packages": [
-    "jane-php/open-api-3"
-   ],
-   "summary": "Jane: Instantiation RCE via parameter description -> raw PHPDoc */ breakout (jane-php/open-api-3)",
-   "published": "2026-11-19",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-q8v2-3j4h-xg2p",
-   "cve": "CVE-2026-63412",
-   "ecosystem": "Packagist",
-   "packages": [
-    "jane-php/open-api-3"
-   ],
-   "summary": "Jane: Instantiation RCE via query parameter name -> raw PHPDoc */ breakout (jane-php/open-api-3)",
-   "published": "2026-11-19",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-x9xr-53qx-9qcf",
-   "cve": "CVE-2026-63413",
-   "ecosystem": "Packagist",
-   "packages": [
-    "jane-php/open-api-3"
-   ],
-   "summary": "Jane: Instantiation RCE via header parameter name -> raw PHPDoc */ breakout (jane-php/open-api-3)",
    "published": "2026-11-19",
    "exploited": false
   }
