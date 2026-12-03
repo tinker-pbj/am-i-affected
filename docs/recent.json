@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:12+00:00",
+ "generated": "2026-12-03T02:47+00:00",
  "days": 14,
  "advisories": [
   {
@@ -23,6 +23,19 @@
    "summary": "monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image",
    "published": "2026-11-20",
    "exploited": true
+  },
+  {
+   "id": "GHSA-hhpj-h56m-9f2p",
+   "cve": "CVE-2026-135389",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/pion/dtls/v2",
+    "github.com/pion/dtls/v3",
+    "github.com/pion/dtls/v4"
+   ],
+   "summary": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+   "published": "2026-12-03",
+   "exploited": false
   },
   {
    "id": "GHSA-v36f-rjg3-3v46",
@@ -286,17 +299,6 @@
     "nltk"
    ],
    "summary": "NLTK incomplete fix: additional JVM/JAR sandbox bypass through unvalidated launcher tokens in java() command arguments",
-   "published": "2026-11-19",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-8fh7-7q4q-cq52",
-   "cve": "CVE-2026-75521",
-   "ecosystem": "Go",
-   "packages": [
-    "miren.dev/runtime"
-   ],
-   "summary": "Miren Runtime: Authentication bypass in RPC layer: unverified TLS client certificates grant cluster superuser access",
    "published": "2026-11-19",
    "exploited": false
   },
