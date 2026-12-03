@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:16+00:00",
+ "generated": "2026-12-03T22:05+00:00",
  "days": 14,
  "advisories": [
   {
@@ -289,17 +289,6 @@
    ],
    "summary": "Refitter allows arbitrary code execution through unescaped OpenAPI paths",
    "published": "2026-11-20",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-833v-v58w-294h",
-   "cve": "CVE-2026-76807",
-   "ecosystem": "npm",
-   "packages": [
-    "@doist/todoist-mcp"
-   ],
-   "summary": "Todoist MCP Server: Browser DNS rebinding lets websites write and delete Todoist data through local MCP server",
-   "published": "2026-11-19",
    "exploited": false
   },
   {
