@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:39+00:00",
+ "generated": "2026-12-04T15:25+00:00",
  "days": 14,
  "advisories": [
   {
@@ -190,17 +190,6 @@
    ],
    "summary": "ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments",
    "published": "2026-11-24",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-4hrh-34w3-5ww8",
-   "cve": "CVE-2026-104099",
-   "ecosystem": "Go",
-   "packages": [
-    "github.com/fabiolb/fabio"
-   ],
-   "summary": "Fabio: Access-control bypass through unnormalized request paths",
-   "published": "2026-11-20",
    "exploited": false
   }
  ]
