@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:19+00:00",
+ "generated": "2026-12-04T19:27+00:00",
  "days": 14,
  "advisories": [
   {
@@ -11,17 +11,6 @@
    ],
    "summary": "Xen Orchestra: Empty-object login token",
    "published": "2026-11-23",
-   "exploited": true
-  },
-  {
-   "id": "PYSEC-2026-4401",
-   "cve": "CVE-2026-133968",
-   "ecosystem": "PyPI",
-   "packages": [
-    "monailabel"
-   ],
-   "summary": "monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image",
-   "published": "2026-11-20",
    "exploited": true
   },
   {
