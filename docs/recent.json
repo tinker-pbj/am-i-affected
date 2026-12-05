@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:13+00:00",
+ "generated": "2026-12-05T21:03+00:00",
  "days": 14,
  "advisories": [
   {
@@ -32,6 +32,17 @@
     "wasmtime"
    ],
    "summary": "Cranelift spillslot offsets wrap for very large function frames",
+   "published": "2026-12-04",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-vm84-8c4p-64hx",
+   "cve": "CVE-2026-68548",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/xyproto/algernon"
+   ],
+   "summary": "Algernon: Authorization bypass on case-insensitive filesystems",
    "published": "2026-12-04",
    "exploited": false
   },
