@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:11+00:00",
+ "generated": "2026-12-05T01:46+00:00",
  "days": 14,
  "advisories": [
   {
@@ -12,6 +12,28 @@
    "summary": "Xen Orchestra: Empty-object login token",
    "published": "2026-11-23",
    "exploited": true
+  },
+  {
+   "id": "RUSTSEC-2026-0637",
+   "cve": null,
+   "ecosystem": "crates.io",
+   "packages": [
+    "wasmtime"
+   ],
+   "summary": "Cranelift: various jump offsets could overflow at extreme ends of ranges.",
+   "published": "2026-12-04",
+   "exploited": false
+  },
+  {
+   "id": "RUSTSEC-2026-0634",
+   "cve": null,
+   "ecosystem": "crates.io",
+   "packages": [
+    "wasmtime"
+   ],
+   "summary": "Cranelift spillslot offsets wrap for very large function frames",
+   "published": "2026-12-04",
+   "exploited": false
   },
   {
    "id": "GHSA-vxjw-gv4f-vq58",
