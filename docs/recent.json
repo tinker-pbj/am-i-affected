@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-07T17:19+00:00",
+ "generated": "2026-12-07T19:44+00:00",
  "days": 14,
  "advisories": [
-  {
-   "id": "GHSA-2r3w-c2vx-fv5g",
-   "cve": "CVE-2026-133469",
-   "ecosystem": "npm",
-   "packages": [
-    "xo-server"
-   ],
-   "summary": "Xen Orchestra: Empty-object login token",
-   "published": "2026-11-23",
-   "exploited": true
-  },
   {
    "id": "RUSTSEC-2026-0637",
    "cve": null,
