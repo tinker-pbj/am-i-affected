@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-08T23:17+00:00",
+ "generated": "2026-12-09T01:39+00:00",
  "days": 14,
  "advisories": [
+  {
+   "id": "GHSA-qmhq-mh7j-xr7c",
+   "cve": "CVE-2026-126837",
+   "ecosystem": "npm",
+   "packages": [
+    "mongodb"
+   ],
+   "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+   "published": "2026-12-08",
+   "exploited": false
+  },
   {
    "id": "GHSA-2grc-qr7q-6m36",
    "cve": "CVE-2026-82401",
