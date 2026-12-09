@@ -1,7 +1,73 @@
 {
- "generated": "2026-12-09T19:25+00:00",
+ "generated": "2026-12-09T21:25+00:00",
  "days": 14,
  "advisories": [
+  {
+   "id": "GHSA-grmc-r8vw-226r",
+   "cve": "CVE-2026-85282",
+   "ecosystem": "npm",
+   "packages": [
+    "enclave-vm"
+   ],
+   "summary": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
+   "published": "2026-12-09",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-6mpw-63xj-mghh",
+   "cve": "CVE-2026-85283",
+   "ecosystem": "npm",
+   "packages": [
+    "enclave-vm"
+   ],
+   "summary": "Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map()",
+   "published": "2026-12-09",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-r2vf-x7cg-3g52",
+   "cve": "CVE-2026-103934",
+   "ecosystem": "npm",
+   "packages": [
+    "@enclave-vm/core"
+   ],
+   "summary": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+   "published": "2026-12-09",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-738m-7888-jfv8",
+   "cve": "CVE-2026-105215",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/zitadel/zitadel"
+   ],
+   "summary": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+   "published": "2026-12-09",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-45f2-5q3r-xgg6",
+   "cve": "CVE-2026-105212",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/zitadel/zitadel"
+   ],
+   "summary": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+   "published": "2026-12-09",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-hw87-7mx2-47cw",
+   "cve": "CVE-2024-35233",
+   "ecosystem": "Maven",
+   "packages": [
+    "org.geoserver:gs-restconfig"
+   ],
+   "summary": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
+   "published": "2026-12-09",
+   "exploited": false
+  },
   {
    "id": "GHSA-qmhq-mh7j-xr7c",
    "cve": "CVE-2026-126837",
