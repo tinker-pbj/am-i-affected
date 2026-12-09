@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-09T21:25+00:00",
+ "generated": "2026-12-09T23:26+00:00",
  "days": 14,
  "advisories": [
+  {
+   "id": "GHSA-m9x7-h9px-p447",
+   "cve": "CVE-2026-95856",
+   "ecosystem": "npm",
+   "packages": [
+    "@circleci/mcp-server-circleci"
+   ],
+   "summary": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+   "published": "2026-12-09",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-jwj7-74jh-p5c4",
+   "cve": "CVE-2026-95855",
+   "ecosystem": "npm",
+   "packages": [
+    "@circleci/mcp-server-circleci"
+   ],
+   "summary": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+   "published": "2026-12-09",
+   "exploited": false
+  },
   {
    "id": "GHSA-grmc-r8vw-226r",
    "cve": "CVE-2026-85282",
@@ -54,6 +76,17 @@
     "github.com/zitadel/zitadel"
    ],
    "summary": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+   "published": "2026-12-09",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-hgm3-wq4h-8vvq",
+   "cve": "CVE-2026-129245",
+   "ecosystem": "Maven",
+   "packages": [
+    "org.geoserver:gs-main"
+   ],
+   "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
    "published": "2026-12-09",
    "exploited": false
   },
@@ -271,25 +304,25 @@
    "exploited": false
   },
   {
-   "id": "GHSA-7wwv-x6mc-pxqx",
-   "cve": "CVE-2026-69179",
-   "ecosystem": "Packagist",
+   "id": "GHSA-pjj3-3jg9-6632",
+   "cve": "CVE-2026-133649",
+   "ecosystem": "Maven",
    "packages": [
-    "tastyigniter/tastyigniter"
+    "org.apache.struts:struts2-core"
    ],
-   "summary": "TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager",
-   "published": "2026-11-25",
+   "summary": "Apache Struts: HTTP method restriction on an action class is not enforced",
+   "published": "2026-11-30",
    "exploited": false
   },
   {
-   "id": "GHSA-743w-g9pf-8p94",
-   "cve": "CVE-2026-69178",
-   "ecosystem": "Packagist",
+   "id": "GHSA-mxcr-j5q5-7m98",
+   "cve": "CVE-2026-133642",
+   "ecosystem": "Maven",
    "packages": [
-    "tastyigniter/tastyigniter"
+    "org.apache.struts:struts2-core"
    ],
-   "summary": "TastyIgniter mail template editor allows remote code execution via server-side template injection",
-   "published": "2026-11-25",
+   "summary": "Apache Struts: Path-based access control bypass via action path mapping",
+   "published": "2026-11-30",
    "exploited": false
   }
  ]
