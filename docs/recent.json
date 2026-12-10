@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-09T23:26+00:00",
+ "generated": "2026-12-10T02:02+00:00",
  "days": 14,
  "advisories": [
+  {
+   "id": "GHSA-7h2h-f5h3-mjg5",
+   "cve": "CVE-2026-129311",
+   "ecosystem": "npm",
+   "packages": [
+    "@enclave-vm/core"
+   ],
+   "summary": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+   "published": "2026-12-09",
+   "exploited": false
+  },
   {
    "id": "GHSA-m9x7-h9px-p447",
    "cve": "CVE-2026-95856",
@@ -300,6 +311,19 @@
     "nukeviet/nukeviet"
    ],
    "summary": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+   "published": "2026-11-30",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-c4ww-8wjx-7f4w",
+   "cve": "CVE-2026-133644",
+   "ecosystem": "Maven",
+   "packages": [
+    "org.apache.struts:struts2-bean-validation-plugin",
+    "org.apache.struts:struts2-core",
+    "org.apache.struts:struts2-rest-plugin"
+   ],
+   "summary": "Apache Struts: HTTP method restriction on action's default method not enforced",
    "published": "2026-11-30",
    "exploited": false
   },
