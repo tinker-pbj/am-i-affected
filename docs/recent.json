@@ -1,7 +1,41 @@
 {
- "generated": "2026-12-10T23:39+00:00",
+ "generated": "2026-12-11T01:59+00:00",
  "days": 14,
  "advisories": [
+  {
+   "id": "GHSA-r7g8-78wq-m666",
+   "cve": "CVE-2026-63631",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/kubeflow/hub"
+   ],
+   "summary": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+   "published": "2026-12-11",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-xx8h-gw9m-m95p",
+   "cve": "CVE-2026-77624",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/akuity/kargo"
+   ],
+   "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+   "published": "2026-12-11",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-c84m-p8px-4wpx",
+   "cve": "CVE-2026-77402",
+   "ecosystem": "Packagist",
+   "packages": [
+    "spiral/framework",
+    "spiral/session"
+   ],
+   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+   "published": "2026-12-11",
+   "exploited": false
+  },
   {
    "id": "GHSA-7h2h-f5h3-mjg5",
    "cve": "CVE-2026-129311",
