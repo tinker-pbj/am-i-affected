@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-11T23:25+00:00",
+ "generated": "2026-12-12T01:57+00:00",
  "days": 14,
  "advisories": [
+  {
+   "id": "GHSA-hmvv-g278-4x95",
+   "cve": null,
+   "ecosystem": "npm",
+   "packages": [
+    "@convex-dev/auth"
+   ],
+   "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+   "published": "2026-12-12",
+   "exploited": false
+  },
   {
    "id": "GHSA-xv5j-cwgj-22r4",
    "cve": "CVE-2026-95858",
@@ -282,6 +293,17 @@
    ],
    "summary": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
    "published": "2026-12-03",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-c7wh-8726-4mmj",
+   "cve": "CVE-2026-132092",
+   "ecosystem": "PyPI",
+   "packages": [
+    "django"
+   ],
+   "summary": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
+   "published": "2026-12-02",
    "exploited": false
   },
   {
