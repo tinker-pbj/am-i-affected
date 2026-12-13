@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:18+00:00",
+ "generated": "2026-12-13T23:18+00:00",
  "days": 14,
  "advisories": [
   {
@@ -81,6 +81,17 @@
    ],
    "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
    "published": "2026-12-11",
+   "exploited": false
+  },
+  {
+   "id": "GRADLE-2026-0014",
+   "cve": null,
+   "ecosystem": "Maven",
+   "packages": [
+    "org.gradle:gradle-core"
+   ],
+   "summary": "Code injection in Gradle Kotlin DSL plugin accessors allows dependency publishers to run arbitrary code in builds",
+   "published": "2026-12-10",
    "exploited": false
   },
   {
