@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:26+00:00",
+ "generated": "2026-12-13T19:31+00:00",
  "days": 14,
  "advisories": [
   {
@@ -11,6 +11,17 @@
    ],
    "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
    "published": "2026-12-12",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-xv5j-cwgj-22r4",
+   "cve": "CVE-2026-95858",
+   "ecosystem": "npm",
+   "packages": [
+    "@circleci/mcp-server-circleci"
+   ],
+   "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+   "published": "2026-12-11",
    "exploited": false
   },
   {
