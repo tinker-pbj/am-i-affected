@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T12:06+00:00",
+ "generated": "2026-12-14T14:11+00:00",
  "days": 14,
  "advisories": [
   {
@@ -414,41 +414,6 @@
     "nukeviet/nukeviet"
    ],
    "summary": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
-   "published": "2026-11-30",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-c4ww-8wjx-7f4w",
-   "cve": "CVE-2026-133644",
-   "ecosystem": "Maven",
-   "packages": [
-    "org.apache.struts:struts2-bean-validation-plugin",
-    "org.apache.struts:struts2-core",
-    "org.apache.struts:struts2-rest-plugin"
-   ],
-   "summary": "Apache Struts: HTTP method restriction on action's default method not enforced",
-   "published": "2026-11-30",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-pjj3-3jg9-6632",
-   "cve": "CVE-2026-133649",
-   "ecosystem": "Maven",
-   "packages": [
-    "org.apache.struts:struts2-core"
-   ],
-   "summary": "Apache Struts: HTTP method restriction on an action class is not enforced",
-   "published": "2026-11-30",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-mxcr-j5q5-7m98",
-   "cve": "CVE-2026-133642",
-   "ecosystem": "Maven",
-   "packages": [
-    "org.apache.struts:struts2-core"
-   ],
-   "summary": "Apache Struts: Path-based access control bypass via action path mapping",
    "published": "2026-11-30",
    "exploited": false
   }
