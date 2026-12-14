@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-14T16:04+00:00",
+ "generated": "2026-12-14T17:51+00:00",
  "days": 14,
  "advisories": [
+  {
+   "id": "GHSA-v5f6-vr9p-5pr6",
+   "cve": null,
+   "ecosystem": "npm",
+   "packages": [
+    "@convex-dev/auth"
+   ],
+   "summary": "Convex Auth v1: Account takeover with phone sign-in",
+   "published": "2026-12-14",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-8294-qrgq-r2pw",
+   "cve": null,
+   "ecosystem": "npm",
+   "packages": [
+    "@convex-dev/auth"
+   ],
+   "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+   "published": "2026-12-14",
+   "exploited": false
+  },
   {
    "id": "GHSA-hmvv-g278-4x95",
    "cve": null,
