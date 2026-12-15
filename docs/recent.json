@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:43+00:00",
+ "generated": "2026-12-15T19:45+00:00",
  "days": 14,
  "advisories": [
   {
@@ -337,28 +337,6 @@
    ],
    "summary": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
    "published": "2026-12-02",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-v36f-rjg3-3v46",
-   "cve": "CVE-2026-140004",
-   "ecosystem": "npm",
-   "packages": [
-    "websocket-driver"
-   ],
-   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-   "published": "2026-12-01",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-pf93-24xc-xgxc",
-   "cve": "CVE-2026-140016",
-   "ecosystem": "RubyGems",
-   "packages": [
-    "websocket-driver"
-   ],
-   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-   "published": "2026-12-01",
    "exploited": false
   }
  ]
