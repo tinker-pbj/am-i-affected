@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:58+00:00",
+ "generated": "2026-12-15T03:55+00:00",
  "days": 14,
  "advisories": [
   {
@@ -347,17 +347,6 @@
     "websocket-driver"
    ],
    "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-   "published": "2026-12-01",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-ghv9-86vm-4v8m",
-   "cve": "CVE-2026-137199",
-   "ecosystem": "npm",
-   "packages": [
-    "cross-spawn"
-   ],
-   "summary": "cross-spawn: Command injection on Windows when spawning batch files",
    "published": "2026-12-01",
    "exploited": false
   },
