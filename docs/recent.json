@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:02+00:00",
+ "generated": "2026-12-16T16:56+00:00",
  "days": 14,
  "advisories": [
   {
@@ -326,17 +326,6 @@
    ],
    "summary": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
    "published": "2026-12-03",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-c7wh-8726-4mmj",
-   "cve": "CVE-2026-132092",
-   "ecosystem": "PyPI",
-   "packages": [
-    "django"
-   ],
-   "summary": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
-   "published": "2026-12-02",
    "exploited": false
   }
  ]
