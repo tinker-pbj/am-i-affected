@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:18+00:00",
+ "generated": "2026-12-17T02:58+00:00",
  "days": 14,
  "advisories": [
   {
@@ -335,19 +335,6 @@
     "github.com/getfider/fider"
    ],
    "summary": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
-   "published": "2026-12-03",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-hhpj-h56m-9f2p",
-   "cve": "CVE-2026-135389",
-   "ecosystem": "Go",
-   "packages": [
-    "github.com/pion/dtls/v2",
-    "github.com/pion/dtls/v3",
-    "github.com/pion/dtls/v4"
-   ],
-   "summary": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
    "published": "2026-12-03",
    "exploited": false
   }
