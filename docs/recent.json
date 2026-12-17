@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:49+00:00",
+ "generated": "2026-12-17T01:18+00:00",
  "days": 14,
  "advisories": [
   {
@@ -11,6 +11,17 @@
     "vite-plus"
    ],
    "summary": "Vite: Network-exposed development server permits remote code execution",
+   "published": "2026-12-16",
+   "exploited": true
+  },
+  {
+   "id": "GHSA-qc22-rmgc-vg94",
+   "cve": "CVE-2026-133968",
+   "ecosystem": "PyPI",
+   "packages": [
+    "monailabel"
+   ],
+   "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
    "published": "2026-12-16",
    "exploited": true
   },
@@ -261,17 +272,6 @@
    "exploited": false
   },
   {
-   "id": "GHSA-h9jm-vfr6-ppcp",
-   "cve": "CVE-2026-64854",
-   "ecosystem": "Go",
-   "packages": [
-    "github.com/versity/versitygw"
-   ],
-   "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
-   "published": "2026-12-07",
-   "exploited": false
-  },
-  {
    "id": "GHSA-rh46-vc3j-w2w3",
    "cve": "CVE-2026-104088",
    "ecosystem": "Go",
@@ -280,6 +280,17 @@
     "github.com/openbao/openbao/v2"
    ],
    "summary": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+   "published": "2026-12-07",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-h9jm-vfr6-ppcp",
+   "cve": "CVE-2026-64854",
+   "ecosystem": "Go",
+   "packages": [
+    "github.com/versity/versitygw"
+   ],
+   "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
    "published": "2026-12-07",
    "exploited": false
   },
