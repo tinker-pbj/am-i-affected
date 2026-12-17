@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:57+00:00",
+ "generated": "2026-12-17T19:00+00:00",
  "days": 14,
  "advisories": [
   {
@@ -325,17 +325,6 @@
    ],
    "summary": "Algernon: Authorization bypass on case-insensitive filesystems",
    "published": "2026-12-04",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-vxjw-gv4f-vq58",
-   "cve": "CVE-2026-65840",
-   "ecosystem": "Go",
-   "packages": [
-    "github.com/getfider/fider"
-   ],
-   "summary": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
-   "published": "2026-12-03",
    "exploited": false
   }
  ]
