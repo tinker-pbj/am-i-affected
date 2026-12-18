@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:03+00:00",
+ "generated": "2026-12-18T23:44+00:00",
  "days": 14,
  "advisories": [
   {
@@ -24,6 +24,17 @@
    "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
    "published": "2026-12-16",
    "exploited": true
+  },
+  {
+   "id": "GHSA-x786-6gw9-p85p",
+   "cve": "CVE-2026-143945",
+   "ecosystem": "npm",
+   "packages": [
+    "node"
+   ],
+   "summary": "Node.js: V8's JSON parser has a use-after-free",
+   "published": "2026-12-17",
+   "exploited": false
   },
   {
    "id": "GHSA-v5f6-vr9p-5pr6",
@@ -303,17 +314,6 @@
    ],
    "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
    "published": "2026-12-07",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-vm84-8c4p-64hx",
-   "cve": "CVE-2026-68548",
-   "ecosystem": "Go",
-   "packages": [
-    "github.com/xyproto/algernon"
-   ],
-   "summary": "Algernon: Authorization bypass on case-insensitive filesystems",
-   "published": "2026-12-04",
    "exploited": false
   }
  ]
