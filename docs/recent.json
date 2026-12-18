@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:56+00:00",
+ "generated": "2026-12-18T13:11+00:00",
  "days": 14,
  "advisories": [
   {
@@ -303,28 +303,6 @@
    ],
    "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
    "published": "2026-12-07",
-   "exploited": false
-  },
-  {
-   "id": "RUSTSEC-2026-0637",
-   "cve": null,
-   "ecosystem": "crates.io",
-   "packages": [
-    "wasmtime"
-   ],
-   "summary": "Cranelift: various jump offsets could overflow at extreme ends of ranges.",
-   "published": "2026-12-04",
-   "exploited": false
-  },
-  {
-   "id": "RUSTSEC-2026-0634",
-   "cve": null,
-   "ecosystem": "crates.io",
-   "packages": [
-    "wasmtime"
-   ],
-   "summary": "Cranelift spillslot offsets wrap for very large function frames",
-   "published": "2026-12-04",
    "exploited": false
   },
   {
