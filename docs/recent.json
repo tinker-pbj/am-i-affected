@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:04+00:00",
+ "generated": "2026-12-22T06:48+00:00",
  "days": 14,
  "advisories": [
   {
@@ -268,6 +268,17 @@
     "mongodb"
    ],
    "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+   "published": "2026-12-08",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-x24x-6cph-g679",
+   "cve": "CVE-2026-120506",
+   "ecosystem": "PyPI",
+   "packages": [
+    "orjson"
+   ],
+   "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
    "published": "2026-12-08",
    "exploited": false
   },
