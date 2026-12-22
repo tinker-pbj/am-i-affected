@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:55+00:00",
+ "generated": "2026-12-22T21:30+00:00",
  "days": 14,
  "advisories": [
   {
@@ -24,6 +24,72 @@
    "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
    "published": "2026-12-16",
    "exploited": true
+  },
+  {
+   "id": "GHSA-jg5c-8mvg-5wph",
+   "cve": "CVE-2026-145650",
+   "ecosystem": "npm",
+   "packages": [
+    "pnpm"
+   ],
+   "summary": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+   "published": "2026-12-22",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-j89j-5m6r-cr2q",
+   "cve": "CVE-2026-93603",
+   "ecosystem": "npm",
+   "packages": [
+    "vm2"
+   ],
+   "summary": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+   "published": "2026-12-22",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-6454-5x88-m6jw",
+   "cve": "CVE-2026-93606",
+   "ecosystem": "npm",
+   "packages": [
+    "vm2"
+   ],
+   "summary": "vm2 host Promise species handling allows sandbox escape",
+   "published": "2026-12-22",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-cj6c-8r52-wgg4",
+   "cve": "CVE-2026-97386",
+   "ecosystem": "PyPI",
+   "packages": [
+    "abstractintegratedmodule"
+   ],
+   "summary": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+   "published": "2026-12-22",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-f4gj-9m66-8rcx",
+   "cve": "CVE-2026-63468",
+   "ecosystem": "Maven",
+   "packages": [
+    "org.openidentityplatform.openam:openam-entitlements"
+   ],
+   "summary": "OpenAM has remote code execution via XACML policy import",
+   "published": "2026-12-22",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-5hgj-6j53-p729",
+   "cve": "CVE-2026-62261",
+   "ecosystem": "Maven",
+   "packages": [
+    "org.openidentityplatform.openam:openam-scripting"
+   ],
+   "summary": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+   "published": "2026-12-22",
+   "exploited": false
   },
   {
    "id": "GHSA-x786-6gw9-p85p",
@@ -268,28 +334,6 @@
     "mongodb"
    ],
    "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
-   "published": "2026-12-08",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-x24x-6cph-g679",
-   "cve": "CVE-2026-120506",
-   "ecosystem": "PyPI",
-   "packages": [
-    "orjson"
-   ],
-   "summary": "orjson: compact serializer can write past the output buffer when closing nested arrays",
-   "published": "2026-12-08",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-2grc-qr7q-6m36",
-   "cve": "CVE-2026-82401",
-   "ecosystem": "Go",
-   "packages": [
-    "gogs.io/gogs"
-   ],
-   "summary": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
    "published": "2026-12-08",
    "exploited": false
   }
