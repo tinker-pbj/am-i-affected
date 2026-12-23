@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:30+00:00",
+ "generated": "2026-12-23T02:29+00:00",
  "days": 14,
  "advisories": [
   {
@@ -324,17 +324,6 @@
    ],
    "summary": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
    "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-qmhq-mh7j-xr7c",
-   "cve": "CVE-2026-126837",
-   "ecosystem": "npm",
-   "packages": [
-    "mongodb"
-   ],
-   "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
-   "published": "2026-12-08",
    "exploited": false
   }
  ]
