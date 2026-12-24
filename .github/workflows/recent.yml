@@ -1,6 +1,6 @@
 name: Refresh recent critical advisories
 on:
-  schedule: [{ cron: "23 */2 * * *" }]   # every 2 hours
+  schedule: [{ cron: "23 */2 * * *" }]   # asked for every 2 hours; GitHub runs it every 3 to 9
   workflow_dispatch:
 permissions: { contents: write }
 jobs:

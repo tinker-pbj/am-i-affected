@@ -7,6 +7,7 @@
 <meta name="description" content="Paste a lockfile or SBOM (npm, yarn, pnpm, bun, Gemfile.lock, poetry, uv, requirements.txt, Cargo.lock, go.sum, composer.lock, Maven, Gradle, NuGet, Dart, Elixir, Swift, R) and see which known vulnerabilities hit your dependencies, plus this week's big ones. Runs in your browser, no sign-up.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="canonical" href="https://amiaffected.dev/">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta property="og:title" content="Am I Affected?">
 <meta property="og:description" content="Paste a lockfile, see which known vulnerabilities hit your dependencies. Runs in your browser, nothing uploaded, no sign-up.">
 <meta property="og:url" content="https://amiaffected.dev/">
@@ -75,7 +76,7 @@ footer{color:var(--mut);font-size:.8rem;text-align:center;margin-top:26px}footer
 
   <section class="card"><h2>New critical vulnerabilities, last 14 days <span class="mut" id="recentMeta" style="font-weight:500"></span></h2>
     <div id="recent" class="recent"><span class="mut">Loading…</span></div>
-    <p class="mut" style="margin:10px 0 0">Updated every 2 hours from OSV.dev. <span class="chip CRITICAL" style="font-size:.66rem">EXPLOITED</span> = on CISA's list of vulnerabilities attackers are actively using. Check your lockfile below to see if any of these (or older ones) hit you.</p></section>
+    <p class="mut" style="margin:10px 0 0">Updated several times a day from OSV.dev. <span class="chip CRITICAL" style="font-size:.66rem">EXPLOITED</span> = on CISA's list of vulnerabilities attackers are actively using. Check your lockfile below to see if any of these (or older ones) hit you.</p></section>
   <section class="card">
     <h2>Check a public GitHub repo</h2>
     <div class="repo"><input id="repo" type="url" spellcheck="false" autocomplete="off" placeholder="https://github.com/owner/repo"><button id="goRepo">Check repo</button></div>
