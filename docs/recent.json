@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:03+00:00",
+ "generated": "2026-12-24T00:26+00:00",
  "days": 14,
  "advisories": [
   {
@@ -214,116 +214,6 @@
    ],
    "summary": "Code injection in Gradle Kotlin DSL plugin accessors allows dependency publishers to run arbitrary code in builds",
    "published": "2026-12-10",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-7h2h-f5h3-mjg5",
-   "cve": "CVE-2026-129311",
-   "ecosystem": "npm",
-   "packages": [
-    "@enclave-vm/core"
-   ],
-   "summary": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-m9x7-h9px-p447",
-   "cve": "CVE-2026-95856",
-   "ecosystem": "npm",
-   "packages": [
-    "@circleci/mcp-server-circleci"
-   ],
-   "summary": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-jwj7-74jh-p5c4",
-   "cve": "CVE-2026-95855",
-   "ecosystem": "npm",
-   "packages": [
-    "@circleci/mcp-server-circleci"
-   ],
-   "summary": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-grmc-r8vw-226r",
-   "cve": "CVE-2026-85282",
-   "ecosystem": "npm",
-   "packages": [
-    "enclave-vm"
-   ],
-   "summary": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-6mpw-63xj-mghh",
-   "cve": "CVE-2026-85283",
-   "ecosystem": "npm",
-   "packages": [
-    "enclave-vm"
-   ],
-   "summary": "Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map()",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-r2vf-x7cg-3g52",
-   "cve": "CVE-2026-103934",
-   "ecosystem": "npm",
-   "packages": [
-    "@enclave-vm/core"
-   ],
-   "summary": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-738m-7888-jfv8",
-   "cve": "CVE-2026-105215",
-   "ecosystem": "Go",
-   "packages": [
-    "github.com/zitadel/zitadel"
-   ],
-   "summary": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-45f2-5q3r-xgg6",
-   "cve": "CVE-2026-105212",
-   "ecosystem": "Go",
-   "packages": [
-    "github.com/zitadel/zitadel"
-   ],
-   "summary": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-hgm3-wq4h-8vvq",
-   "cve": "CVE-2026-129245",
-   "ecosystem": "Maven",
-   "packages": [
-    "org.geoserver:gs-main"
-   ],
-   "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-   "published": "2026-12-09",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-hw87-7mx2-47cw",
-   "cve": "CVE-2024-35233",
-   "ecosystem": "Maven",
-   "packages": [
-    "org.geoserver:gs-restconfig"
-   ],
-   "summary": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
-   "published": "2026-12-09",
    "exploited": false
   }
  ]
