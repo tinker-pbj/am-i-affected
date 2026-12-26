@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T00:08+00:00",
+ "generated": "2026-12-26T06:01+00:00",
  "days": 14,
  "advisories": [
   {
@@ -122,17 +122,6 @@
    ],
    "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
    "published": "2026-12-14",
-   "exploited": false
-  },
-  {
-   "id": "GHSA-hmvv-g278-4x95",
-   "cve": "CVE-2026-159421",
-   "ecosystem": "npm",
-   "packages": [
-    "@convex-dev/auth"
-   ],
-   "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
-   "published": "2026-12-12",
    "exploited": false
   }
  ]
