@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:09+00:00",
+ "generated": "2026-12-29T03:00+00:00",
  "days": 14,
  "advisories": [
   {
@@ -24,6 +24,28 @@
    "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
    "published": "2026-12-16",
    "exploited": true
+  },
+  {
+   "id": "GHSA-h42g-x9f9-rgvr",
+   "cve": "CVE-2026-161211",
+   "ecosystem": "npm",
+   "packages": [
+    "vnu-jar"
+   ],
+   "summary": "Validator has remote code execution in the checker service through request-supplied schemas",
+   "published": "2026-12-28",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-h42g-x9f9-rgvr",
+   "cve": "CVE-2026-161211",
+   "ecosystem": "Maven",
+   "packages": [
+    "nu.validator:validator"
+   ],
+   "summary": "Validator has remote code execution in the checker service through request-supplied schemas",
+   "published": "2026-12-28",
+   "exploited": false
   },
   {
    "id": "GHSA-jg5c-8mvg-5wph",
