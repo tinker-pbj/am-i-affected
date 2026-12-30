@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:15+00:00",
+ "generated": "2026-12-30T02:44+00:00",
  "days": 14,
  "advisories": [
   {
@@ -46,6 +46,39 @@
    "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
    "published": "2026-12-16",
    "exploited": true
+  },
+  {
+   "id": "GHSA-764j-84wf-2r33",
+   "cve": null,
+   "ecosystem": "crates.io",
+   "packages": [
+    "brotlic-sys"
+   ],
+   "summary": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+   "published": "2026-12-29",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-x524-jrqf-vwq6",
+   "cve": null,
+   "ecosystem": "Maven",
+   "packages": [
+    "com.aayushatharva.brotli4j:all",
+    "com.aayushatharva.brotli4j:brotli4j",
+    "com.aayushatharva.brotli4j:native-linux-aarch64",
+    "com.aayushatharva.brotli4j:native-linux-armv7",
+    "com.aayushatharva.brotli4j:native-linux-ppc64le",
+    "com.aayushatharva.brotli4j:native-linux-riscv64",
+    "com.aayushatharva.brotli4j:native-linux-s390x",
+    "com.aayushatharva.brotli4j:native-linux-x86_64",
+    "com.aayushatharva.brotli4j:native-osx-aarch64",
+    "com.aayushatharva.brotli4j:native-osx-x86_64",
+    "com.aayushatharva.brotli4j:native-windows-aarch64",
+    "com.aayushatharva.brotli4j:native-windows-x86_64"
+   ],
+   "summary": "Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
+   "published": "2026-12-29",
+   "exploited": false
   },
   {
    "id": "GHSA-jg5c-8mvg-5wph",
