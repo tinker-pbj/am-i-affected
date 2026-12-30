@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:56+00:00",
+ "generated": "2026-12-30T23:38+00:00",
  "days": 14,
  "advisories": [
   {
@@ -25,27 +25,48 @@
    "exploited": true
   },
   {
-   "id": "GHSA-p4f5-76q4-ffq7",
-   "cve": "CVE-2026-140097",
-   "ecosystem": "npm",
-   "packages": [
-    "vite",
-    "vite-plus"
-   ],
-   "summary": "Vite: Network-exposed development server permits remote code execution",
-   "published": "2026-12-16",
-   "exploited": true
-  },
-  {
-   "id": "GHSA-qc22-rmgc-vg94",
-   "cve": "CVE-2026-133968",
+   "id": "GHSA-cpqq-22v3-2wfm",
+   "cve": "CVE-2026-15978",
    "ecosystem": "PyPI",
    "packages": [
-    "monailabel"
+    "sglang"
    ],
-   "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-   "published": "2026-12-16",
-   "exploited": true
+   "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+   "published": "2026-12-30",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-wg5r-4h8f-3w25",
+   "cve": "CVE-2026-162280",
+   "ecosystem": "RubyGems",
+   "packages": [
+    "debug"
+   ],
+   "summary": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+   "published": "2026-12-30",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-7r39-x8rp-x2hf",
+   "cve": "CVE-2026-162279",
+   "ecosystem": "RubyGems",
+   "packages": [
+    "debug"
+   ],
+   "summary": "debug: Remote debugger cookie is not checked for some kinds of clients",
+   "published": "2026-12-30",
+   "exploited": false
+  },
+  {
+   "id": "GHSA-rc5x-vh5v-473f",
+   "cve": "CVE-2026-64625",
+   "ecosystem": "Packagist",
+   "packages": [
+    "wwbn/avideo"
+   ],
+   "summary": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"\u2026\"`",
+   "published": "2026-12-30",
+   "exploited": false
   },
   {
    "id": "GHSA-764j-84wf-2r33",
